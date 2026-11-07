@@ -55,16 +55,16 @@ int num=0,num_do=0;
 ///////////////////////////////////////////////////////////////
 void turnUD(void){
   if(xL!=512){
-    if(0<=xL && xL<=100){arm.up(10);return;}
-    if(900<xL && xL<=1024){arm.down(10);return;} 
-    if(100<xL && xL<=200){arm.up(20);return;}
-    if(800<xL && xL<=900){arm.down(20);return;}
-    if(200<xL && xL<=300){arm.up(25);return;}
-    if(700<xL && xL<=800){arm.down(25);return;}
-    if(300<xL && xL<=400){arm.up(30);return;}
-    if(600<xL && xL<=700){arm.down(30);return;}
-    if(400<xL && xL<=480){arm.up(35);return;}
-    if(540<xL && xL<=600){arm.down(35);return;} 
+    if(0<=xL && xL<=100){arm.up(5);return;}
+    if(900<xL && xL<=1024){arm.down(5);return;} 
+    if(100<xL && xL<=200){arm.up(5);return;}
+    if(800<xL && xL<=900){arm.down(5);return;}
+    if(200<xL && xL<=300){arm.up(5);return;}
+    if(700<xL && xL<=800){arm.down(5);return;}
+    if(300<xL && xL<=400){arm.up(5);return;}
+    if(600<xL && xL<=700){arm.down(5);return;}
+    if(400<xL && xL<=480){arm.up(5);return;}
+    if(540<xL && xL<=600){arm.down(5);return;} 
     }
 }
 ///////////////////////////////////////////////////////////////
